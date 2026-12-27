@@ -20,7 +20,7 @@ seen = set()
 @app.event("member_joined_channel")
 def joined(event, say):
     if event["channel"] == os.environ["SLACK_CHANNEL"]:
-        say(f'Hooray <@{event["user"]}>! Merry Christmas :christmassy:')
+        say(f'Hooray <@{event["user"]}>! Christmas is over :cryin: Hmm, **happy new year** :fireworksdark: :firework_loaded_crossbow:')
 
 @app.command("/gimme-my-id")
 def me(ack, respond, command):
@@ -49,7 +49,7 @@ def xmas_tree(ack, respond, command):
     ack()
     msg = command["text"].strip()
     if not msg:
-        respond(":bean_no: You forgot to leave me a message!")
+        respond(":bean_no: U forgot to leave me a message!")
         return
 
     name = command["user_name"][:30]
@@ -110,7 +110,7 @@ def pick_ornament(ack, respond, action):
 @app.command("/view-the-tree")
 def view_tree(ack, respond, command):
     ack()
-    respond(":blobby-camera: *Snapping a photo* of the tree... It may take up to a minute!")
+    respond(":blobby-camera: *Snapping a photo* of the tree... :loading: _It may take up to a minute!_")
 
     def capture():
         with sync_playwright() as p:
