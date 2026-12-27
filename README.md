@@ -15,7 +15,7 @@ Please join [#sleek](https://hackclub.enterprise.slack.com/archives/C0CTWTHPGSV)
 # Installation
 1. Clone this repo.
 ```sh
-git clone https://github.com/nploc102/sleek_slack_bot.git
+git clone https://github.com/nploc102/sleek_xmas_tree.git
 ```
 2. Download dependencies.
 ```
