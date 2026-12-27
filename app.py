@@ -134,7 +134,7 @@ def view_tree(ack, respond, command):
 def watch_tree():
     seen.update((requests.get(gifts_url, timeout=5).json() or {}).keys())
     while True:
-        time.sleep(10)
+        time.sleep(5)
         data = requests.get(gifts_url, timeout=5).json() or {}
         for key, gift in data.items():
             if key in seen:
